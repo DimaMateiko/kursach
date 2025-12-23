@@ -1,0 +1,4 @@
+*
+!public/
+!exercise_types.json
+!.gitignore
